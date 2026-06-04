@@ -1,0 +1,50 @@
+{% extends 'base.html' %}
+
+{% block title %} О нашем магазине {% endblock %}
+
+{% block content %}
+<style>
+.for_img {
+        display: block;
+    margin: auto;
+}
+
+</style>
+
+    <h2 style="text-align: center;" >Добро пожаловать в наш книжный магазин!</h2>
+
+    <p style="margin: 20px;">
+        Мы рады приветствовать вас в самом уютном уголке для любителей чтения.
+        Наш магазин создан для того, чтобы каждый мог найти здесь историю по душе
+        и открыть для себя новых любимых авторов.
+    </p>
+
+    <article>
+        <h2 style="text-align: center;" >Наш ассортимент</h2>
+<div style="text-align: center;">
+    <a href="/books/">
+        <img src="https://assets.d4u.ru/public/storage/articles/Yk4vUtCORs1KOhdR3KlRWSFI97em5DFkHg7RUZwh.jpg" alt="Книжная полка" width="400">
+    </a>
+</div>
+        <p style="margin: 20px;">
+            У нас богатый и тщательно подобранный ассортимент.
+            Прямо сейчас в нашем каталоге представлено <strong>5 лучших книг</strong> разных жанров:
+            от захватывающих фэнтези-приключений до глубокой классики и философских притч.
+            Мы выбираем только самые интересные и качественные издания.
+        </p>
+    </article>
+
+    <article>
+        <h2 style="margin: 20px;" >Как нас найти</h2>
+        <p style="margin: 20px;">
+            Мы всегда рады видеть вас в нашем магазине!<br>
+            <strong>Наш адрес:</strong> г. Москва, ул. Читательская, д. 5.<br>
+            <strong>Время работы:</strong> ежедневно с 10:00 до 20:00.<br>
+            <strong>Телефон:</strong> +7 (999) 123-45-67
+        </p>
+        <p style="margin: 20px;">
+            Приходите к нам за новыми впечатлениями и отличными книгами!
+        </p>
+    </article>
+
+{% endblock %}

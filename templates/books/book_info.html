@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+
+{% block title %} {{ title }} {% endblock %}
+
+{% block content %}
+
+        <h1> {{ title }}</h1>
+<div style="margin: 20px;">
+        <h5>{{ book.title }} ({{ book.year }})</h5>
+        <h5>{{ book.author }}</h5>
+        <h6>{{ book.short_description }}</h6>
+        <p>{{ book.description }}</p>
+
+        {% if book.year > 2010 %}
+            <p>Новинка</p>
+        {% else %}
+            <p>Классика</p>
+        {% endif %}
+        <br>
+        <hr>
+</div>
+
+{% endblock %}

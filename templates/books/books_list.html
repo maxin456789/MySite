@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+
+{% block title %} {{ title }} {% endblock %}
+
+{% block content %}
+<style>
+    .book-title {
+        font-size: 1.4em;
+        font-weight: bold;
+        text-decoration: none;
+        color: #333;
+    }
+
+
+</style>
+
+    <h1 style="text-align: center"> {{ title }}</h1>
+    {% for book in books %}
+<div style="margin: 20px;">
+<a href="{{ url_for('html_book_det', book_id=1) }}" class="book-title">{{ book.title }} ({{ book.year }})</a>
+        <h6>{{ book.author }}</h6>
+        <p>{{ book.short_description }}</p>
+        <p> Жанр: {{ book.genre }}</p>
+        <br>
+        <hr>
+    </div>
+    {% endfor %}
+
+{% endblock %}
