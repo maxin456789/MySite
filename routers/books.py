@@ -33,6 +33,7 @@ async def book_details(book_id: int):
     return book_list[book_id]
 
 
+
 @router.post("/", response_model=Book, status_code=status.HTTP_201_CREATED)
 async def book_create(book: Book):
     """Добавить Книгу."""
